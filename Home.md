@@ -1,3 +1,3 @@
 Welcome to the solid-giggle wiki!
 
-[[Test]]
+[[Test2]]
